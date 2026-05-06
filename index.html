@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Sarikar | Portfolio</title>
+
+  <!-- Google Fonts: Bebas Neue (display) + Outfit (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================================================
+       NAVBAR
+  ================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">AS<span class="dot">.</span></div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <!-- Dark / Light Mode Toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ================================================
+       HOME / HERO SECTION
+  ================================================ -->
+  <section class="hero" id="home">
+    <!-- Animated background grid -->
+    <div class="hero-bg-grid"></div>
+
+    <div class="hero-content">
+      <!-- Left: Text -->
+      <div class="hero-text reveal">
+        <p class="hero-tag">BBA Student &middot; Tech Enthusiast &middot; AI Explorer</p>
+
+        <h1 class="hero-name">ADITYA<br /><span class="name-accent">SARIKAR</span></h1>
+
+        <p class="hero-intro">
+          I am a BBA student interested in technology, business, and learning new skills.
+          I enjoy creating projects, exploring AI tools, and improving my creativity through
+          web development and design. I am passionate about professional growth and developing
+          innovative ideas — and I aspire to pursue an MBA at a top-tier institution.
+        </p>
+
+        <div class="hero-btns">
+          <!-- Place your resume PDF at: assets/resume/Aditya_Sarikar_Resume.pdf -->
+          <a href="assets/resume/Aditya_Sarikar_Resume.pdf" download class="btn btn-primary">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#projects" class="btn btn-outline">View My Work</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="mailto:adityasarikar@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="https://github.com/adityasarikar" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/aditya-sarikar-603491329/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Photo -->
+      <div class="hero-photo reveal-right">
+        <div class="photo-frame">
+          <!--
+            Replace this with your actual photo file:
+            assets/images/profile.jpg
+            (rename: ChatGPT_Image_May_6__2026__10_47_17_AM.png → profile.jpg)
+          -->
+          <img
+            src="assets/images/profile.jpg"
+            alt="Aditya Sarikar"
+            class="profile-img"
+            onerror="this.src='https://ui-avatars.com/api/?name=Aditya+Sarikar&size=400&background=F59E0B&color=0a0a0a&bold=true'"
+          />
+          <div class="photo-badge">
+            <i class="fas fa-map-marker-alt"></i> Vijayapur, India
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       ABOUT ME SECTION
+  ================================================ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">ABOUT <span class="accent">ME</span></h2>
+      </div>
+
+      <div class="about-grid">
+
+        <!-- Education Card -->
+        <div class="about-card reveal">
+          <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Education</h3>
+          <ul class="about-list">
+            <li>
+              <strong>BBA — Bachelor of Business Administration</strong>
+              Currently Pursuing (1st Year)<br />
+              <span class="sub">MIT Vishwaprayag University (MITVPU), Pune</span>
+            </li>
+            <li>
+              <strong>PUC — Pre-University Course (12th)</strong>
+              Commerce Stream<br />
+              <span class="sub">Karnataka State Board</span>
+            </li>
+            <li>
+              <strong>SSLC — Secondary School (10th)</strong>
+              <span class="sub">Karnataka State Board</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Interests Card -->
+        <div class="about-card reveal">
+          <div class="card-icon"><i class="fas fa-heart"></i></div>
+          <h3>Interests</h3>
+          <div class="tag-cloud">
+            <span class="tag">Artificial Intelligence</span>
+            <span class="tag">Web Development</span>
+            <span class="tag">Civic Technology</span>
+            <span class="tag">UI/UX Design</span>
+            <span class="tag">Entrepreneurship</span>
+            <span class="tag">Business Strategy</span>
+            <span class="tag">Open Source</span>
+            <span class="tag">♟ Chess</span>
+            <span class="tag">🎾 Tennis</span>
+            <span class="tag">🏸 Badminton</span>
+            <span class="tag">⚫ Go (Weiqi)</span>
+          </div>
+        </div>
+
+        <!-- Career Goals Card -->
+        <div class="about-card reveal">
+          <div class="card-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Career Goals</h3>
+          <p>
+            To build innovative AI-powered products that solve real-world problems
+            at scale. I aim to work at the intersection of business and technology,
+            contributing to India's growing startup ecosystem. My long-term goal is to
+            pursue an <strong>MBA from a top-tier institution</strong> and lead a
+            high-impact venture. Actively seeking internships in web development and
+            AI product roles.
+          </p>
+        </div>
+
+        <!-- Strengths Card -->
+        <div class="about-card reveal">
+          <div class="card-icon"><i class="fas fa-bolt"></i></div>
+          <h3>Strengths</h3>
+          <div class="strengths">
+            <div class="strength-item">
+              <span>Problem Solving</span>
+              <div class="strength-bar"><div class="strength-fill" style="--w:90%"></div></div>
+            </div>
+            <div class="strength-item">
+              <span>Web Development</span>
+              <div class="strength-bar"><div class="strength-fill" style="--w:80%"></div></div>
+            </div>
+            <div class="strength-item">
+              <span>AI Tools & Prompting</span>
+              <div class="strength-bar"><div class="strength-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="strength-item">
+              <span>Creative Thinking</span>
+              <div class="strength-bar"><div class="strength-fill" style="--w:88%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       ACHIEVEMENTS SECTION
+       (Real certificates from your uploaded PDFs)
+  ================================================ -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">ACHIEVE<span class="accent">MENTS</span></h2>
+      </div>
+
+      <div class="achievements-grid">
+
+        <!-- Certificate 1: Cisco Netacad — Intro to Modern AI -->
+        <div class="achievement-card reveal">
+          <div class="cert-img-wrap">
+            <!--
+              Place your Cisco certificate image here:
+              assets/images/cert-cisco.jpg
+              (export/screenshot from: IntrotoModernAIUpdate20260214-31-jo5k8n.pdf)
+            -->
+            <img
+              src="assets/images/cert-cisco.jpg"
+              alt="Cisco Netacad Certificate"
+              onerror="this.parentElement.innerHTML='<div class=\'cert-placeholder\'><i class=\'fas fa-certificate\'></i><span>Cisco Netacad</span></div>'"
+            />
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Cisco Networking Academy</span>
+            <h4>Introduction to Modern AI</h4>
+            <p>
+              Completed Cisco Netacad's Introduction to Modern AI course — covering AI
+              fundamentals, LLMs, multimodal prompting, chatbot use cases, and
+              machine translation. Issued: <strong>14 Feb 2026</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Certificate 2: Yuva AI for All — NASSCOM / INDIAai -->
+        <div class="achievement-card reveal">
+          <div class="cert-img-wrap">
+            <!--
+              Place your Yuva AI certificate image here:
+              assets/images/cert-yuvaai.jpg
+              (export/screenshot from: Aditya_Sarikar_97723.pdf)
+            -->
+            <img
+              src="assets/images/cert-yuvaai.jpg"
+              alt="Yuva AI for All Certificate"
+              onerror="this.parentElement.innerHTML='<div class=\'cert-placeholder\'><i class=\'fas fa-certificate\'></i><span>Yuva AI for All</span></div>'"
+            />
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">NASSCOM FutureSkills · INDIAai</span>
+            <h4>Yuva AI for All</h4>
+            <p>
+              Certificate of Participation in the Yuva AI for All programme —
+              a MeitY–NASSCOM Digital Skilling Initiative.
+              Issued by Dr. Abhilasha Gaur, CEO, IT-ITeS SSC NASSCOM.
+              Issued: <strong>13 Feb 2026</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Certificate 3: Coursera — Organizational Behavior, IESE Business School -->
+        <div class="achievement-card reveal">
+          <div class="cert-img-wrap">
+            <!--
+              Place your Coursera certificate image here:
+              assets/images/cert-coursera.jpg
+              (export/screenshot from: Organistion_Behaviour_How_to_Manage_People_My_Certificate.pdf)
+            -->
+            <img
+              src="assets/images/cert-coursera.jpg"
+              alt="Coursera Certificate"
+              onerror="this.parentElement.innerHTML='<div class=\'cert-placeholder\'><i class=\'fas fa-certificate\'></i><span>Coursera · IESE</span></div>'"
+            />
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Coursera · IESE Business School</span>
+            <h4>Organizational Behavior: How to Manage People</h4>
+            <p>
+              Completed this course by IESE Business School (University of Navarra) on Coursera.
+              Covers leadership, team dynamics, and people management.
+              Verify: <a href="https://coursera.org/verify/F82JNHQMD783" target="_blank" rel="noopener" class="cert-link">F82JNHQMD783</a>.
+              Issued: <strong>Nov 16, 2025</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Certificate 4: MITVPU — AI for All Module -->
+        <div class="achievement-card reveal">
+          <div class="cert-img-wrap">
+            <img
+              src="assets/images/cert-mitvpu.jpg"
+              alt="MITVPU AI for All"
+              onerror="this.parentElement.innerHTML='<div class=\'cert-placeholder\'><i class=\'fas fa-award\'></i><span>MITVPU</span></div>'"
+            />
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">MITVPU · AI for All Program</span>
+            <h4>AI for All — Module 5 (Portfolio Project)</h4>
+            <p>
+              Active participant in the AI for All undergraduate program at MITVPU.
+              Completed project-based learning modules covering civic tech, AI ethics,
+              prompt engineering, and digital portfolio development.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       PROJECTS SECTION
+       (Corrected — no mix-up between projects)
+  ================================================ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">MY <span class="accent">PROJECTS</span></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- PROJECT 1 (FEATURED): CivicAI India -->
+        <div class="project-card featured reveal">
+          <div class="project-img">
+            <!--
+              Place screenshot here: assets/images/proj-civicai.jpg
+              (screenshot of: https://adityasarikar.github.io/adityasarikar/)
+            -->
+            <img
+              src="assets/images/proj-civicai.jpg"
+              alt="CivicAI India"
+              onerror="this.parentElement.innerHTML='<div class=\'proj-placeholder\'><i class=\'fas fa-city\'></i><span>CivicAI India</span></div>'"
+            />
+            <div class="project-overlay">
+              <a href="https://adityasarikar.github.io/adityasarikar/" target="_blank" rel="noopener" class="btn btn-sm">
+                <i class="fas fa-external-link-alt"></i> View Live
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-badge">Featured Project · AI Civic Tech</span>
+            <h3>CivicAI India</h3>
+            <p>
+              A national-scale AI-powered civic complaint platform where citizens can
+              file complaints in multiple languages, with GPS-based location tagging,
+              biometric authentication, automatic escalation up to PMO & NHRC level,
+              RTI auto-generation, officer scorecards, and a JalSeva water helpline
+              chatbot — all powered by the Claude AI API.
+            </p>
+            <div class="tech-stack">
+              <span>HTML / CSS / JS</span>
+              <span>Claude API</span>
+              <span>GPS API</span>
+              <span>Multilingual</span>
+            </div>
+            <a href="https://adityasarikar.github.io/adityasarikar/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <i class="fas fa-external-link-alt"></i> View Project
+            </a>
+          </div>
+        </div>
+
+        <!-- PROJECT 2: AI4A Waste Complaint System -->
+        <div class="project-card reveal">
+          <div class="project-img">
+            <!--
+              Place screenshot here: assets/images/proj-ai4a.jpg
+            -->
+            <img
+              src="assets/images/proj-ai4a.jpg"
+              alt="AI4A Project — AI Waste Complaint System"
+              onerror="this.parentElement.innerHTML='<div class=\'proj-placeholder\'><i class=\'fas fa-brain\'></i><span>AI4A Project</span></div>'"
+            />
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm"><i class="fas fa-eye"></i> View</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-badge">AI4A Program · Civic Tech</span>
+            <h3>AI Waste Complaint System</h3>
+            <p>
+              An AI-powered system where citizens photograph waste issues — the AI
+              identifies the problem type, extracts GPS location from the image
+              metadata, and auto-generates a complaint ticket routed to the
+              appropriate municipal officer. Built as part of the MITVPU AI4A program.
+            </p>
+            <div class="tech-stack">
+              <span>Computer Vision</span>
+              <span>AI/ML</span>
+              <span>Civic Tech</span>
+            </div>
+            <a href="#" class="btn btn-outline btn-sm">View Project</a>
+          </div>
+        </div>
+
+        <!-- PROJECT 3: Design Thinking Project -->
+        <div class="project-card reveal">
+          <div class="project-img">
+            <!--
+              Place screenshot here: assets/images/proj-design.jpg
+            -->
+            <img
+              src="assets/images/proj-design.jpg"
+              alt="Design Thinking Project"
+              onerror="this.parentElement.innerHTML='<div class=\'proj-placeholder\'><i class=\'fas fa-lightbulb\'></i><span>Design Thinking</span></div>'"
+            />
+            <div class="project-overlay">
+              <a href="#" class="btn btn-sm"><i class="fas fa-eye"></i> View</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-badge">Design Thinking · MITVPU</span>
+            <h3>Design Thinking Project</h3>
+            <p>
+              Applied human-centred design thinking methodology to identify and
+              solve real civic problems. Included empathy mapping, ideation sessions,
+              rapid prototyping, and user testing with community members in Vijayapur.
+            </p>
+            <div class="tech-stack">
+              <span>UX Research</span>
+              <span>Prototyping</span>
+              <span>User Testing</span>
+            </div>
+            <a href="#" class="btn btn-outline btn-sm">View Project</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       GALLERY SECTION
+  ================================================ -->
+  <section class="section section-alt" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Photos & Certificates</span>
+        <h2 class="section-title">MY <span class="accent">GALLERY</span></h2>
+      </div>
+
+      <div class="gallery-grid">
+        <!--
+          Each gallery-item needs:
+          - data-src="assets/images/..." → used by lightbox
+          - <img src="..."> → thumbnail
+        -->
+
+        <div class="gallery-item reveal" data-src="assets/images/profile.jpg">
+          <img src="assets/images/profile.jpg" alt="Aditya Sarikar"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><i class=\'fas fa-user\'></i><span>My Photo</span></div>'" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item reveal" data-src="assets/images/cert-cisco.jpg">
+          <img src="assets/images/cert-cisco.jpg" alt="Cisco Netacad Certificate"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><i class=\'fas fa-certificate\'></i><span>Cisco Cert</span></div>'" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item reveal" data-src="assets/images/cert-yuvaai.jpg">
+          <img src="assets/images/cert-yuvaai.jpg" alt="Yuva AI Certificate"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><i class=\'fas fa-certificate\'></i><span>Yuva AI Cert</span></div>'" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item reveal" data-src="assets/images/cert-coursera.jpg">
+          <img src="assets/images/cert-coursera.jpg" alt="Coursera Certificate"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><i class=\'fas fa-certificate\'></i><span>Coursera Cert</span></div>'" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item reveal" data-src="assets/images/proj-civicai.jpg">
+          <img src="assets/images/proj-civicai.jpg" alt="CivicAI India Project"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><i class=\'fas fa-laptop-code\'></i><span>CivicAI India</span></div>'" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+        <div class="gallery-item reveal" data-src="assets/images/gallery-event.jpg">
+          <img src="assets/images/gallery-event.jpg" alt="Event Photo"
+            onerror="this.parentElement.innerHTML='<div class=\'gallery-placeholder\'><i class=\'fas fa-image\'></i><span>Event Photo</span></div>'" />
+          <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       CONTACT SECTION
+  ================================================ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">GET IN <span class="accent">TOUCH</span></h2>
+      </div>
+
+      <div class="contact-wrap">
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal">
+          <h3>Reach Me</h3>
+          <p>
+            Open to internship opportunities in web development, AI, and
+            business. Let's build something meaningful together.
+          </p>
+
+          <div class="contact-items">
+
+            <a href="mailto:adityasarikar@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span>Email</span>
+                <strong>adityasarikar@gmail.com</strong>
+              </div>
+            </a>
+
+            <a href="tel:+917019003073" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span>Phone</span>
+                <strong>+91 70190 03073</strong>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/aditya-sarikar-603491329/" target="_blank" rel="noopener" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+              <div>
+                <span>LinkedIn</span>
+                <strong>aditya-sarikar-603491329</strong>
+              </div>
+            </a>
+
+            <a href="https://adityasarikar.github.io/adityasarikar/" target="_blank" rel="noopener" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <span>GitHub</span>
+                <strong>adityasarikar.github.io</strong>
+              </div>
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-success" id="formSuccess">
+              ✅ Message sent! I'll get back to you soon.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER
+  ================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p>Crafted with ❤️ by <strong>Aditya Sarikar</strong></p>
+        <p class="footer-sub">BBA Student · MITVPU · PRN: BSFU125047</p>
+        <div class="footer-links">
+          <a href="mailto:adityasarikar@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="https://adityasarikar.github.io/adityasarikar/" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/aditya-sarikar-603491329/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================================================
+       LIGHTBOX MODAL (Gallery)
+  ================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+      <i class="fas fa-times"></i>
+    </button>
+    <img src="" alt="Gallery Image enlarged" id="lightboxImg" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
